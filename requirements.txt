@@ -1,1 +1,12 @@
 sentence-transformers
+fastapi 
+uvicorn[standard]
+pydantic 
+sqlalchemy 
+alembic 
+psycopg2-binary 
+redis 
+celery 
+python-multipart 
+python-dotenv
+chromadb
