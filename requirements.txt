@@ -10,3 +10,4 @@ celery
 python-multipart 
 python-dotenv
 chromadb
+typing
