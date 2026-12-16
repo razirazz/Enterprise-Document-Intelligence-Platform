@@ -10,6 +10,7 @@ dependencies = [
     "chromadb>=0.5.0",
     "fastapi>=0.168.0",
     "ipykernel>=7.4.0",
+    "psycopg>=3.3.10",
     "psycopg2-binary>=2.9.13",
     "pydantic>=2.14.4",
     "pydantic-settings>=2.16.4",

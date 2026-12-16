@@ -4,6 +4,7 @@ uvicorn[standard]
 pydantic 
 sqlalchemy 
 alembic 
+psycopg
 psycopg2-binary 
 redis 
 celery 
